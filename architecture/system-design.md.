@@ -1,0 +1,45 @@
+
+# AIOps Sentinel – System Design
+
+## Project Overview
+AIOps Sentinel is an AI-powered AWS cloud monitoring and self-healing platform designed to detect infrastructure anomalies, analyze application logs, and automate recovery operations.
+
+## Core Modules
+
+1. AWS Infrastructure Monitoring
+2. Anomaly Detection
+3. AI-Based Log Analysis
+4. Root Cause Analysis
+5. Automated Self-Healing
+6. Approval-Based Recovery
+7. Incident Notifications
+8. Monitoring Dashboard
+
+## Technology Stack
+
+- Cloud: AWS
+- Infrastructure as Code: Terraform
+- Monitoring: Amazon CloudWatch
+- Automation: AWS Lambda, EventBridge
+- Notifications: Amazon SNS
+- Programming: Python
+- AI Integration: LLM API
+- Dashboard: Flask
+- CI/CD: Jenkins
+- Containers: Docker
+
+## Project Workflow
+
+AWS Infrastructure → CloudWatch Monitoring → Anomaly Detection → AI Analysis → Incident Creation → Recovery Approval → Lambda Recovery → SNS Notification.
+
+## Project Goals
+
+- Improve cloud infrastructure reliability.
+- Detect abnormal system behaviour.
+- Reduce manual troubleshooting.
+- Automate controlled recovery operations.
+- Improve incident visibility and management.
+
+## Implementation Status
+
+Project initialization in progress.
