@@ -15,10 +15,13 @@ resource "aws_instance" "main" {
   subnet_id              = var.subnet_id
   vpc_security_group_ids = [var.security_group_id]
 
+  # Attach IAM Instance Profile
   iam_instance_profile = var.instance_profile
 
+  # Assign Public IP
   associate_public_ip_address = true
 
+  # Root EBS Volume Configuration
   root_block_device {
     volume_size           = 8
     volume_type           = "gp3"
@@ -26,6 +29,7 @@ resource "aws_instance" "main" {
     delete_on_termination = true
   }
 
+  # Enforce IMDSv2
   metadata_options {
     http_endpoint = "enabled"
     http_tokens   = "required"
@@ -33,6 +37,7 @@ resource "aws_instance" "main" {
 
   monitoring = false
 
+  # Resource Tags
   tags = {
     Name        = "${var.project_name}-ec2"
     Environment = var.environment
